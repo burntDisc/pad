@@ -1,0 +1,63 @@
+.app {
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  background: #fff;
+  outline: none;
+  cursor: text;
+  position: relative;
+  touch-action: none;
+}
+
+.hidden-input {
+  position: fixed;
+  top: -200px;
+  left: -200px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  font-size: 16px; /* prevents iOS viewport zoom on focus */
+  border: none;
+  outline: none;
+  resize: none;
+  padding: 0;
+  pointer-events: none;
+  background: transparent;
+  color: transparent;
+  caret-color: transparent;
+}
+
+.char-probe {
+  position: fixed;
+  top: -9999px;
+  left: -9999px;
+  white-space: pre;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 15px;
+  line-height: 22px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.canvas {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 15px;
+  line-height: 22px;
+  color: #000;
+}
+
+.cursor {
+  position: absolute;
+  background: #000;
+  pointer-events: none;
+  animation: blink 1.2s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
